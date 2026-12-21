@@ -273,6 +273,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .card p{color:var(--muted);font-size:15px;flex:1}
 .card ol{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
 .card .btn{margin-top:8px}
+.limited{width:100%;box-sizing:border-box}
+.limited[hidden]{display:none}
+.limited .src{font-size:12.5px;color:var(--muted)}
 .blist{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px;line-height:1.7}
 .tag{font-size:12.5px;font-weight:500;color:var(--accent);background:var(--tint);padding:3px 10px;border-radius:999px}
 .news{margin-top:16px;padding:16px 20px;border-left:3px solid var(--accent);background:var(--bg);border-radius:0 12px 12px 0;font-size:14.5px;color:var(--muted)}
@@ -305,6 +308,21 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
         <a class="btn ghost" href="https://open.kakao.com/o/gU8vjg1i" target="_blank" rel="noopener">오픈채팅방 열기</a>
       </div>
     </div>
+    <div class="card limited" id="onnuri-card" data-end="2027-01-01T00:00:00+09:00" style="margin-top:16px">
+      <span class="tag">기간 한정 · 12월 31일까지</span>
+      <h3>디지털 온누리상품권 10% 특별할인</h3>
+      <p>12월 10일부터 31일까지, 평소 7%이던 할인이 10%로 늘었습니다. 200만 원어치를 183만 원에 살 수 있어 최대 17만 원을 아낄 수 있어요.</p>
+      <ul class="blist">
+        <li>디지털온누리 앱에서 구매하면 신청 없이 자동 적용</li>
+        <li>특별할인 한도는 1인 누적 100만 원, 이후 한도는 7% 할인</li>
+        <li>상품권 보유 한도 200만 원, 예산이 소진되면 조기 종료</li>
+      </ul>
+      <span class="src">출처: 중소벤처기업부 보도자료 (2026.12.09)</span>
+    </div>
+    <script>
+    (function(){var c=document.getElementById('onnuri-card');if(!c)return;
+      if(Date.now()>=new Date(c.getAttribute('data-end')).getTime())c.hidden=true;})();
+    </script>
     <div class="news"><b>2026.11</b> &nbsp;산전·산후 전문 지도자 교육을 이수했습니다. 임신 중이거나 출산 후 회복 운동이 필요한 분도 편하게 문의해 주세요.</div>
   </div>
 </section>
